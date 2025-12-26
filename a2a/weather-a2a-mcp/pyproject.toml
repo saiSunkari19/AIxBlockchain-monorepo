@@ -1,0 +1,15 @@
+[project]
+name = "weather-a2a-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "click>=8.3.1",
+    "dotenv>=0.9.9",
+    "fastmcp>=2.14.0",
+    "geopy>=2.4.1",
+    "google-adk>=1.21.0",
+    "httpx>=0.28.1",
+    "litellm>=1.80.11",
+]
