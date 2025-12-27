@@ -1,7 +1,7 @@
 import json
 from typing import Any
 import httpx
-from .supported_tools import get_alerts_core, get_forecast_by_city_core
+from app.supported_tools import get_alerts_core, get_forecast_by_city_core
 from mcp.server.fastmcp import FastMCP
 
 mcp = FastMCP("weather")
